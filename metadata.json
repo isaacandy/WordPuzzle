@@ -1,0 +1,6 @@
+{
+  "name": "Chainwork",
+  "description": "A daily word-chain and tile-logic card puzzle with a three-tier hint system, streak statistics, and spoiler-free social sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
